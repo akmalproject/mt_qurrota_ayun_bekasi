@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Perbarui domain berikut setelah website dipublikasikan
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://mtqurrotaayunbekasi.vercel.app/sitemap.xml
