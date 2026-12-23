@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Ganti https://example.com dengan domain resmi Ma'had Tahfizh Qurrota A'yun Bekasi saat publikasi -->
+  <url>
+    <loc>https://example.com/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/index.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/index.html?lang=ar"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://example.com/profil.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/profil.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/profil.html?lang=ar"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pendidikan.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/pendidikan.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/pendidikan.html?lang=ar"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://example.com/kegiatan.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/kegiatan.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/kegiatan.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/galeri.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/galeri.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/galeri.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/berita.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/berita.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/berita.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/biaya.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/biaya.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/biaya.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/faq.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/faq.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/kontak.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/kontak.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/kontak.html?lang=ar"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://example.com/pendaftaran.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/pendaftaran.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://example.com/pendaftaran.html?lang=ar"/>
+    <priority>0.9</priority>
+  </url>
+</urlset>

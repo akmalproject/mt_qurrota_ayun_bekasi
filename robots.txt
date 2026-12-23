@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Perbarui domain berikut setelah website dipublikasikan
+Sitemap: https://example.com/sitemap.xml
