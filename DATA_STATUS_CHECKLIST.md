@@ -17,7 +17,7 @@ Sebagian besar informasi resmi website telah terisi lengkap berdasarkan data ter
   - Total Biaya Pendidikan: `Rp8.850.000` (Uang Pangkal Rp5.000.000, Seragam Rp800.000, Kitab Rp1.200.000, Kesantrian Rp1.000.000, Syahriyah/SPP Rp850.000) + Biaya Pendaftaran `Rp200.000`.
   - Rekening Resmi: **Bank Muamalat No. Rek. `305.0123.055`** (Cabang Kalimalang, Bekasi) a.n. **`BAROKAH ILMU BEKASI YYS`**.
 - **Jadwal Harian Resmi (21 Sesi `03.30–22.00 WIB`)** & **7 Kajian Rutin Pekanan Masjid Riyadhus Shalihin**.
-- **9 Fasilitas Resmi**, **Visi & Misi**, **Tagline Resmi**, **Tahun Berdiri 2011**, **Target Hafalan 30 Juz Minimal 3 Tahun**, **14 Mata Pelajaran**, dan **Link Google Maps Resmi**.
+- **9 Fasilitas Resmi**, **Visi & Misi**, **Tagline Resmi**, **Tahun Berdiri 2011**, **Target Hafalan 30 Juz dalam 3 Tahun**, **14 Mata Pelajaran**, dan **Link Google Maps Resmi**.
 
 ## 2. Opsional (Jika Ingin Dilengkapi di Kemudian Hari)
 - Naskah `[SEJARAH SINGKAT]` perjalanan ma'had sejak 2011.

@@ -98,7 +98,7 @@ window.MTQA.CONTENT = {
         tag: "Pendaftaran Santriwati Baru TA 2027–2028 • Setingkat SMA • Berdiri Sejak 2011",
         titleBefore: "Tumbuh Menjadi Penghafal Al-Qur'an, ",
         titleAccent: "Berpemahaman Salafus Shalih",
-        desc: "Tumbuh Menjadi Penghafal Al-Qur'an, Berpemahaman Salafus Shalih, Berbahasa Arab, Disiplin dan Mandiri. Pendidikan wajib asrama lulusan SMP dengan target hafalan 30 juz minimal dalam 3 tahun.",
+        desc: "Tumbuh Menjadi Penghafal Al-Qur'an, Berpemahaman Salafus Shalih, Berbahasa Arab, Disiplin dan Mandiri. Pendidikan wajib asrama lulusan SMP. Target menyelesaikan hafalan 30 juz dalam waktu 3 tahun.",
         imageSrc: "images/gedung-mahad-1.jpg",
         photoLabel: "Gedung Ma'had Tahfizh Qurrota A'yun Bekasi",
         photoSub: "Perumahan Mutiara Insani Blok H 2–4, Mustika Jaya, Kota Bekasi."
@@ -110,7 +110,7 @@ window.MTQA.CONTENT = {
         desc: "Dibina oleh Ustadz Mahfudz Umri, Lc. bersama para Asatidzah lulusan LIPIA Jakarta dan Ma'had Tahfidz melalui 4 sesi halaqah harian dan 14 mata pelajaran ilmu syar'i & bahasa Arab.",
         imageSrc: "images/fasilitas_update/halaqah_di_musholla_01.jpg",
         photoLabel: "Halaqoh Harian Santriwati Ma'had Qurrota A'yun",
-        photoSub: "Target menyelesaikan hafalan 30 Juz minimal dalam waktu 3 tahun."
+        photoSub: "Target menyelesaikan hafalan 30 juz dalam waktu 3 tahun."
       },
       {
         tag: "Wajib Asrama Khusus Muslimah • Mustika Jaya, Kota Bekasi",
@@ -132,7 +132,7 @@ window.MTQA.CONTENT = {
       {
         icon: "bookOpen",
         title: "Target Tahfizh 30 Juz",
-        desc: "Target menyelesaikan hafalan 30 juz minimal dalam waktu 3 tahun disertai Syahadah Tahfidz."
+        desc: "Menyelesaikan hafalan 30 Juz dalam waktu 3 tahun dan memperoleh Syahadah Tahfidz."
       },
       {
         icon: "scroll",
@@ -173,7 +173,7 @@ window.MTQA.CONTENT = {
       ],
       facts: [
         { value: "Sejak 2011", label: "Tahun Berdiri" },
-        { value: "30 Juz / 3 Thn", label: "Target Hafalan Minimal" },
+        { value: "30 Juz / 3 Thn", label: "Target Hafalan" },
         { value: "26 Santriwati", label: "Kuota Penerimaan" },
         { value: "14 Mapel", label: "Syar'i & Bahasa Arab" }
       ],
@@ -186,7 +186,7 @@ window.MTQA.CONTENT = {
     programsSection: {
       eyebrow: "Program Pendidikan",
       heading: "Sistem & Program Resmi Ma'had",
-      subtitle: "Program pendidikan setingkat SMA bagi lulusan SMP khusus muslimah dengan kuota penerimaan 26 santriwati dan target hafalan 30 juz minimal dalam 3 tahun.",
+      subtitle: "Program pendidikan setingkat SMA bagi lulusan SMP khusus muslimah dengan kuota penerimaan 26 santriwati dan target menyelesaikan hafalan 30 juz dalam waktu 3 tahun.",
       cta: "Pelajari Kurikulum & Mata Pelajaran",
       circleTitle: "Pembinaan Terpadu",
       circleSub: "Tahfizh 30 Juz • Ilmu Syar'i • Adab Muslimah",
@@ -205,7 +205,7 @@ window.MTQA.CONTENT = {
         {
           icon: "sparkles",
           title: "Syahadah Tahfidz 30 Juz",
-          desc: "Target menyelesaikan hafalan 30 juz minimal dalam 3 tahun dan memperoleh Syahadah Tahfidz."
+          desc: "Menyelesaikan hafalan 30 Juz dalam waktu 3 tahun dan memperoleh Syahadah Tahfidz."
         },
         {
           icon: "award",
@@ -679,7 +679,7 @@ window.MTQA.CONTENT = {
           title: "Pendaftaran Santriwati Baru Setingkat SMA Tahun Ajaran 2027–2028",
           summary: "Ma'had Tahfizh Qurrota A'yun Bekasi membuka pendaftaran santriwati baru lulusan SMP mulai 21 Oktober 2026 – 15 Januari 2027 (Kuota 26 Santriwati). Lihat brosur resmi, syarat, jadwal tes, dan rekening pendaftaran.",
           paragraphs: [
-            "Ma'had Tahfizh Qurrota A'yun Bekasi membuka Pendaftaran Santriwati Baru setingkat SMA untuk Tahun Ajaran 2027–2028 dengan kuota penerimaan 26 santriwati dan sistem pendidikan wajib asrama selama 3 tahun (target hafalan 30 juz minimal dalam 3 tahun).",
+            "Ma'had Tahfizh Qurrota A'yun Bekasi membuka Pendaftaran Santriwati Baru setingkat SMA untuk Tahun Ajaran 2027–2028 dengan kuota penerimaan 26 santriwati dan sistem pendidikan wajib asrama selama 3 tahun (target menyelesaikan hafalan 30 juz dalam waktu 3 tahun).",
             "Jadwal Penerimaan Resmi: Pendaftaran dibuka mulai 21 Oktober 2026 hingga 15 Januari 2027, Tes Seleksi dilaksanakan pada 17 Januari 2027, Pengumuman kelulusan pada 23 Januari 2027, dan pelunasan biaya awal pendidikan sebelum 31 Januari 2027.",
             "Cara Pendaftaran: (1) Ketik DAFTAR kirim ke WhatsApp resmi 0878-8672-7425; (2) Mengisi formulir pendaftaran online melalui link yang dikirimkan; (3) Transfer biaya pendaftaran sebesar Rp200.000,- ke Bank Muamalat No. Rek. 305.0123.055 Cabang Kalimalang, Bekasi a.n. BAROKAH ILMU BEKASI YYS lalu segera konfirmasi ke nomor WhatsApp 0878-8672-7425.",
             "Syarat Penerimaan: Muslimah lulusan SMP, melengkapi berkas (pas foto 4×6 berwarna 6 lembar berjilbab hitam background merah, FC Ijazah SMP, FC KTP orangtua, FC Kartu Keluarga), lulus tes seleksi, wajib didampingi wali santriwati (ayah/paman), membawa surat keterangan sehat bebas TBC, serta mengisi surat pernyataan menaati peraturan ma'had."
@@ -755,7 +755,7 @@ window.MTQA.CONTENT = {
           { label: "Pembina Ma'had", value: "Ustadz Mahfudz Umri, Lc.", status: "confirmed" },
           { label: "Pengajar Ma'had", value: "Para Asatidzah lulusan LIPIA Jakarta dan Ma'had Tahfidz", status: "confirmed" },
           { label: "Tagline Resmi", value: "Tumbuh Menjadi Penghafal Al-Qur'an, Berpemahaman Salafus Shalih, Berbahasa Arab, Disiplin dan Mandiri.", status: "confirmed" },
-          { label: "Sistem, Target & Kuota", value: "Wajib Asrama Setingkat SMA (Lulusan SMP) • Target 30 Juz Minimal 3 Tahun • Kuota 26 Santriwati", status: "confirmed" },
+          { label: "Sistem, Target & Kuota", value: "Wajib Asrama Setingkat SMA (Lulusan SMP) • Target 30 Juz (3 Tahun) • Kuota 26 Santriwati", status: "confirmed" },
           { label: "Alamat Sekretariat", value: "Perumahan Mutiara Insani Blok H 2–4, Jl. Kelapa Dua, RT 06/RW 08, Kelurahan Padurenan, Kecamatan Mustika Jaya, Kota Bekasi.", status: "confirmed" },
           { label: "Nomor Kontak Resmi", value: "WhatsApp: 0878-8672-7425", status: "confirmed" }
         ],
@@ -776,7 +776,7 @@ window.MTQA.CONTENT = {
 
       pendidikan: {
         title: "Pendidikan & Kurikulum",
-        subtitle: "Informasi resmi sistem pendidikan setingkat SMA wajib asrama, target hafalan 30 juz minimal 3 tahun, 14 mata pelajaran, materi kewanitaan, program pengabdian, dan ijazah/syahadah.",
+        subtitle: "Informasi resmi sistem pendidikan setingkat SMA wajib asrama, target menyelesaikan hafalan 30 juz dalam waktu 3 tahun, 14 mata pelajaran, materi kewanitaan, program pengabdian, dan ijazah/syahadah.",
         systemTitle: "Sistem & Masa Pendidikan",
         systemCards: [
           {
@@ -801,7 +801,7 @@ window.MTQA.CONTENT = {
         tahfizhTitle: "Program Tahfizh Al-Qur'an",
         tahfizhDesc: "Program Tahfizh Al-Qur'an dibina setiap hari melalui 4 sesi halaqah (Setoran Hafalan Baru, Setoran Muroja'ah, Halaqah Tahsin, dan Halaqah Persiapan Hafalan Baru) serta dimotivasi lewat Musabaqoh Hifdzil Qur'an.",
         tahfizhTargetLabel: "Target Hafalan Santriwati (Terkonfirmasi)",
-        tahfizhTargetDesc: "Menyelesaikan hafalan 30 Juz minimal dalam waktu 3 tahun dan memperoleh Syahadah Tahfidz.",
+        tahfizhTargetDesc: "Menyelesaikan hafalan 30 Juz dalam waktu 3 tahun dan memperoleh Syahadah Tahfidz.",
         curriculumTitle: "Kurikulum & 14 Mata Pelajaran Terkonfirmasi",
         curriculumSubtitle: "Diajarkan oleh para Asatidzah lulusan LIPIA Jakarta dan Ma'had Tahfidz pada sesi Kelas Pagi (10.00–11.30 WIB) dan Kelas Siang (13.00–14.00 WIB).",
         subjectGroups: [
@@ -1020,7 +1020,7 @@ window.MTQA.CONTENT = {
             topic: "Program Tahfizh",
             status: "confirmed",
             q: "Apa target hafalan santriwati dan bagaimana program tahfizhnya?",
-            a: "Target hafalan santriwati adalah menyelesaikan hafalan 30 Juz minimal dalam waktu 3 tahun melalui 4 sesi halaqah harian. Santriwati yang menyelesaikan hafalan 30 juz mendapatkan Syahadah Tahfidz."
+            a: "Target hafalan santriwati adalah menyelesaikan hafalan 30 Juz dalam waktu 3 tahun melalui 4 sesi halaqah harian. Santriwati yang menyelesaikan hafalan 30 juz mendapatkan Syahadah Tahfidz."
           },
           {
             topic: "Mata Pelajaran",
@@ -1156,7 +1156,7 @@ window.MTQA.CONTENT = {
         tag: "تسجيل الطالبات الجديدات 2027–2028 • المرحلة الثانوية • تأسس عام 2011م",
         titleBefore: "ننمو لنكون حافظات للقرآن الكريم، ",
         titleAccent: "على فهم السلف الصالح",
-        desc: "ننمو لنكون حافظات للقرآن الكريم، على فهم السلف الصالح، ناطقات باللغة العربية، منضبطات ومستقلات. تعليم داخلي إلزامي لخريجات المتوسطة بهدف إتمام حفظ 30 جزءاً في 3 سنوات على الأقل.",
+        desc: "ننمو لنكون حافظات للقرآن الكريم، على فهم السلف الصالح، ناطقات باللغة العربية، منضبطات ومستقلات. تعليم داخلي إلزامي لخريجات المتوسطة بهدف إتمام حفظ 30 جزءاً خلال 3 سنوات.",
         imageSrc: "images/gedung-mahad-1.jpg",
         photoLabel: "مبنى معهد تحفيظ قرة أعين بيكاسي",
         photoSub: "مجمع موتيارا إنساني بلوك H 2–4، موستيكا جايا، مدينة بيكاسي."
@@ -1168,7 +1168,7 @@ window.MTQA.CONTENT = {
         desc: "بإشراف الأستاذ محفوظ عمري، ليسانس، ونخبة من الأساتذة خريجي معهد العلوم الإسلامية والعربية بجاكرتا (LIPIA) ومعاهد التحفيظ عبر 4 حلقات يومية و14 مادة شرعية ولغوية.",
         imageSrc: "images/fasilitas_update/halaqah_di_musholla_01.jpg",
         photoLabel: "حلقات التحفيظ اليومية في المعهد",
-        photoSub: "هدف إتمام حفظ 30 جزءاً في مدة لا تقل عن 3 سنوات."
+        photoSub: "هدف إتمام حفظ 30 جزءاً خلال 3 سنوات."
       },
       {
         tag: "سكن داخلي إلزامي للطالبات • موستيكا جايا، مدينة بيكاسي",
@@ -1189,7 +1189,7 @@ window.MTQA.CONTENT = {
       {
         icon: "bookOpen",
         title: "هدف حفظ 30 جزءاً",
-        desc: "إتمام حفظ 30 جزءاً في مدة لا تقل عن 3 سنوات مع شهادة التحفيظ المعتمدة."
+        desc: "إتمام حفظ 30 جزءاً خلال 3 سنوات والحصول على شهادة التحفيظ."
       },
       {
         icon: "scroll",
@@ -1229,7 +1229,7 @@ window.MTQA.CONTENT = {
       ],
       facts: [
         { value: "منذ 2011م", label: "سنة التأسيس" },
-        { value: "30 جزءاً / 3 سنوات", label: "هدف الحفظ الأدنى" },
+        { value: "30 جزءاً / 3 سنوات", label: "هدف الحفظ" },
         { value: "26 طالبة", label: "مقاعد القبول" },
         { value: "14 مادة", label: "شرعية ولغوية" }
       ],
@@ -1241,7 +1241,7 @@ window.MTQA.CONTENT = {
     programsSection: {
       eyebrow: "البرامج التعليمية",
       heading: "النظام والبرامج الرسمية للمعهد",
-      subtitle: "برنامج تعليمي بمستوى المرحلة الثانوية لخريجات المتوسطة بسعة قبول 26 طالبة وهدف حفظ 30 جزءاً في 3 سنوات على الأقل.",
+      subtitle: "برنامج تعليمي بمستوى المرحلة الثانوية لخريجات المتوسطة بسعة قبول 26 طالبة وهدف إتمام حفظ 30 جزءاً خلال 3 سنوات.",
       cta: "استعراض المنهج والمواد الدراسية",
       circleTitle: "تربية متكاملة",
       circleSub: "حفظ 30 جزءاً • العلم الشرعي • أدب المسلمة",
@@ -1260,7 +1260,7 @@ window.MTQA.CONTENT = {
         {
           icon: "sparkles",
           title: "شهادة التحفيظ (30 جزءاً)",
-          desc: "هدف إتمام حفظ 30 جزءاً في 3 سنوات على الأقل ومنح شهادة التحفيظ للمُتمّات."
+          desc: "إتمام حفظ 30 جزءاً خلال 3 سنوات والحصول على شهادة التحفيظ."
         },
         {
           icon: "award",
@@ -1849,7 +1849,7 @@ window.MTQA.CONTENT = {
         tahfizhTitle: "برنامج تحفيظ القرآن الكريم",
         tahfizhDesc: "يُنفذ برنامج التحفيظ عبر أربع حلقات يومية (تسميع الحفظ الجديد، المراجعة، التحسين، والتحضير) إضافة إلى مسابقة حفظ القرآن الكريم.",
         tahfizhTargetLabel: "هدف الحفظ للطالبات (بيانات مؤكدة)",
-        tahfizhTargetDesc: "إتمام حفظ 30 جزءاً من القرآن الكريم في مدة لا تقل عن 3 سنوات ومنح شهادة التحفيظ.",
+        tahfizhTargetDesc: "إتمام حفظ 30 جزءاً خلال 3 سنوات والحصول على شهادة التحفيظ.",
         curriculumTitle: "المنهج والمواد الدراسية المعتمدة (14 مادة)",
         curriculumSubtitle: "يُدرّسها نخبة من الأساتذة خريجي LIPIA جاكرتا ومعاهد التحفيظ خلال فترتي الصباح (10:00–11:30) والظهر (13:00–14:00).",
         subjectGroups: [
@@ -2068,7 +2068,7 @@ window.MTQA.CONTENT = {
             topic: "برنامج التحفيظ",
             status: "confirmed",
             q: "ما هو هدف الحفظ للطالبات؟",
-            a: "إتمام حفظ 30 جزءاً من القرآن الكريم في مدة لا تقل عن 3 سنوات عبر 4 حلقات يومية، وتُمنح شهادة التحفيظ لمن تُتم حفظ القرآن كاملاً."
+            a: "إتمام حفظ 30 جزءاً من القرآن الكريم خلال 3 سنوات عبر 4 حلقات يومية، وتُمنح شهادة التحفيظ لمن تُتم حفظ القرآن كاملاً."
           },
           {
             topic: "المواد الدراسية",

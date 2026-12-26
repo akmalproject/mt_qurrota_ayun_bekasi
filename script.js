@@ -217,7 +217,7 @@
       </section>
 
       <!-- D. PROFIL SINGKAT -->
-      <section class="section section-white">
+      <section class="section section-white" id="profil-singkat">
         <div class="container profile-split">
           ${
             assets.profileCampusUrl
@@ -255,7 +255,7 @@
       </section>
 
       <!-- E. PROGRAM PENDIDIKAN (Reference Cards + Circular Showcase) -->
-      <section class="section section-soft">
+      <section class="section section-soft" id="program-pendidikan">
         <div class="container">
           <div class="section-header-flex">
             <div>
@@ -317,7 +317,7 @@
       </section>
 
       <!-- G. KEGIATAN SANTRIWATI (Filterable) -->
-      <section class="section section-tint">
+      <section class="section section-tint" id="kegiatan-santriwati">
         <div class="container">
           <div class="section-header-flex">
             <div>
@@ -345,7 +345,7 @@
       </section>
 
       <!-- H. GALERI PREVIEW -->
-      <section class="section section-white">
+      <section class="section section-white" id="galeri-preview">
         <div class="container">
           <div class="section-header-flex">
             <div>
@@ -365,7 +365,7 @@
       </section>
 
       <!-- I. BERITA & PENGUMUMAN RESMI -->
-      <section class="section section-soft">
+      <section class="section section-soft" id="berita-resmi">
         <div class="container">
           <div class="section-header-flex">
             <div>
@@ -1801,22 +1801,156 @@
 
   let scrollBound = false;
 
+  function revealVisibleInViewport() {
+    const vh = window.innerHeight || 900;
+    document.querySelectorAll(".reveal.reveal-pending").forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh * 0.96 && rect.bottom > -40) {
+        el.classList.remove("reveal-pending");
+        el.classList.add("visible");
+      }
+    });
+  }
+
+  function updateScrollUI() {
+    revealVisibleInViewport();
+    const scrollY = window.scrollY || window.pageYOffset || 0;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0;
+
+    const header = document.getElementById("siteHeader");
+    if (header) header.classList.toggle("scrolled", scrollY > 24);
+
+    const progressBar = document.getElementById("scrollProgressBar");
+    if (progressBar) progressBar.style.width = `${(progress * 100).toFixed(1)}%`;
+
+    const backWrap = document.getElementById("backToTopWrap");
+    if (backWrap) {
+      const visible = scrollY > 260;
+      backWrap.classList.toggle("show", visible);
+      if (!visible) {
+        const menu = document.getElementById("quickJumpMenu");
+        const toggle = document.getElementById("quickJumpToggle");
+        if (menu) {
+          menu.classList.remove("open");
+          menu.setAttribute("aria-hidden", "true");
+        }
+        if (toggle) toggle.setAttribute("aria-expanded", "false");
+      }
+    }
+
+    const ring = document.getElementById("backTopRingFill");
+    if (ring) {
+      const circumference = 119.38;
+      ring.style.strokeDashoffset = String((circumference * (1 - progress)).toFixed(2));
+    }
+  }
+
+  function initQuickJumpMenu() {
+    const btnTop = document.getElementById("backToTopBtn");
+    const toggle = document.getElementById("quickJumpToggle");
+    const menu = document.getElementById("quickJumpMenu");
+    const list = document.getElementById("quickJumpList");
+    if (!btnTop || !toggle || !menu || !list) return;
+
+    const C = window.MTQA.Components;
+    const I = window.MTQA.icon;
+    const topLabel = currentLang === "ar" ? "العودة إلى الأعلى" : "Kembali ke Atas";
+
+    // Build dynamic section list from headings inside #main-content
+    const sections = Array.from(document.querySelectorAll("#main-content section"));
+    const items = [];
+    sections.forEach((sec, idx) => {
+      const heading = sec.querySelector("h2.section-heading, h2.cta-banner-title");
+      if (!heading) return;
+      const text = heading.textContent.trim();
+      if (!text) return;
+      if (!sec.id) sec.id = `bagian-${idx + 1}`;
+      items.push({ id: sec.id, label: text.length > 34 ? text.slice(0, 34) + "…" : text });
+    });
+
+    list.innerHTML = `
+      <button type="button" class="quick-jump-item quick-jump-top" data-jump-target="TOP" role="menuitem">
+        ${I("arrowUp")}
+        <span>${C.esc(topLabel)}</span>
+      </button>
+      ${items
+        .map(
+          (it) => `
+        <button type="button" class="quick-jump-item" data-jump-target="${C.esc(it.id)}" role="menuitem">
+          ${I("chevronRight")}
+          <span>${C.esc(it.label)}</span>
+        </button>
+      `
+        )
+        .join("")}
+    `;
+
+    function setMenuOpen(open) {
+      menu.classList.toggle("open", open);
+      menu.setAttribute("aria-hidden", String(!open));
+      toggle.setAttribute("aria-expanded", String(open));
+    }
+
+    btnTop.addEventListener("click", () => {
+      setMenuOpen(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    toggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setMenuOpen(!menu.classList.contains("open"));
+    });
+
+    list.addEventListener("click", (e) => {
+      const itemBtn = e.target.closest("[data-jump-target]");
+      if (!itemBtn) return;
+      const target = itemBtn.dataset.jumpTarget;
+      setMenuOpen(false);
+      if (target === "TOP") {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        const el = document.getElementById(target);
+        if (el) {
+          const y = el.getBoundingClientRect().top + window.scrollY - 84;
+          window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+        }
+      }
+    });
+
+    updateScrollUI();
+  }
+
   function initGlobalEvents() {
-    // Sticky header shadow (bind once)
+    // Sticky header shadow, scroll progress & Back-to-Top (bind once)
     if (!scrollBound) {
       scrollBound = true;
-      window.addEventListener(
-        "scroll",
-        () => {
-          const header = document.getElementById("siteHeader");
-          if (header) header.classList.toggle("scrolled", window.scrollY > 24);
-        },
-        { passive: true }
-      );
-      // Delegated lightbox click so dynamically filtered gallery cards always work
+      window.addEventListener("scroll", updateScrollUI, { passive: true });
+      window.addEventListener("resize", updateScrollUI, { passive: true });
+      // Delegated lightbox click & click-outside close for Quick Jump menu
       document.addEventListener("click", (e) => {
         const card = e.target.closest("[data-lightbox-index]");
         if (card) openLightbox(Number(card.dataset.lightboxIndex));
+
+        const wrap = document.getElementById("backToTopWrap");
+        const menu = document.getElementById("quickJumpMenu");
+        const toggle = document.getElementById("quickJumpToggle");
+        if (menu && menu.classList.contains("open") && wrap && !wrap.contains(e.target)) {
+          menu.classList.remove("open");
+          menu.setAttribute("aria-hidden", "true");
+          if (toggle) toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          const menu = document.getElementById("quickJumpMenu");
+          const toggle = document.getElementById("quickJumpToggle");
+          if (menu && menu.classList.contains("open")) {
+            menu.classList.remove("open");
+            menu.setAttribute("aria-hidden", "true");
+            if (toggle) toggle.setAttribute("aria-expanded", "false");
+          }
+        }
       });
     }
 
@@ -1849,29 +1983,48 @@
   }
 
   function initScrollReveal() {
+    // Also add .reveal automatically to major section headers & highlight strip for cohesive scroll motion
+    document
+      .querySelectorAll("#main-content .section-header, #main-content .section-header-flex, #main-content .highlight-strip")
+      .forEach((el) => {
+        if (!el.classList.contains("reveal")) el.classList.add("reveal");
+      });
+
     const els = document.querySelectorAll(".reveal:not(.visible)");
     if (!("IntersectionObserver" in window)) {
       els.forEach((el) => el.classList.add("visible"));
       return;
     }
+
+    // Apply subtle stagger delay for sibling cards inside grids
+    const staggerMap = new WeakMap();
     const vh = window.innerHeight || 900;
+
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.remove("reveal-pending");
-            entry.target.classList.add("visible");
-            io.unobserve(entry.target);
+            const el = entry.target;
+            el.classList.remove("reveal-pending");
+            el.classList.add("visible");
+            io.unobserve(el);
           }
         });
       },
-      { threshold: 0.05 }
+      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
     );
+
     els.forEach((el) => {
       const rect = el.getBoundingClientRect();
-      if (rect.top < vh * 0.95) {
+      if (rect.top < vh * 0.92) {
         el.classList.add("visible");
       } else {
+        const parent = el.parentElement;
+        if (parent) {
+          const count = staggerMap.get(parent) || 0;
+          staggerMap.set(parent, count + 1);
+          el.style.transitionDelay = `${Math.min(count, 5) * 65}ms`;
+        }
         el.classList.add("reveal-pending");
         io.observe(el);
       }
@@ -1914,6 +2067,7 @@
     if (footerRoot) footerRoot.innerHTML = C.renderFooter(currentLang);
 
     initGlobalEvents();
+    initQuickJumpMenu();
     initHeroSlider();
     initFacilitiesToggle();
     initActivityFilters("homeActivityFilters", "homeActivitiesGrid");
@@ -1924,6 +2078,18 @@
     initFaqController();
     initContactForm();
     initScrollReveal();
+
+    // Support direct hash navigation (e.g. pendidikan.html#tahfizh, profil.html#fasilitas)
+    if (window.location.hash) {
+      const hashEl = document.getElementById(window.location.hash.slice(1));
+      if (hashEl) {
+        setTimeout(() => {
+          const y = hashEl.getBoundingClientRect().top + window.scrollY - 84;
+          window.scrollTo({ top: Math.max(0, y), behavior: "instant" });
+          updateScrollUI();
+        }, 60);
+      }
+    }
   }
 
   document.addEventListener("DOMContentLoaded", () => {

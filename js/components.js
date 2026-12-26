@@ -99,8 +99,9 @@ window.MTQA.Components = (function () {
     return `
       <a href="#main-content" class="skip-link">${esc(t.skipToContent)}</a>
 
-      <!-- Main Sticky Navbar (Single Clean White Bar) -->
+      <!-- Main Sticky Navbar (Single Clean White Bar + Scroll Progress Line) -->
       <header class="site-header" id="siteHeader">
+        <div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
         <div class="container navbar">
           ${renderBrand(lang, false)}
 
@@ -300,10 +301,35 @@ window.MTQA.Components = (function () {
         </div>
       </footer>
 
-      <a href="${getWaUrl()}" target="_blank" rel="noopener" class="wa-float" aria-label="${esc(t.waFloatLabel)}">
-        ${window.MTQA.icon("whatsapp")}
-        <span>${esc(t.waFloatLabel)}</span>
-      </a>
+      <!-- Floating Quick Controls Stack (Back-to-Top + Quick Section Jump Drop-up + Animated WhatsApp) -->
+      <div class="floating-controls" id="floatingControls">
+        <div class="quick-nav-wrap" id="backToTopWrap">
+          <div class="quick-jump-menu" id="quickJumpMenu" role="menu" aria-hidden="true">
+            <div class="quick-jump-header">
+              <span>${lang === "ar" ? "تنقل سريع في الصفحة" : "Navigasi Cepat Halaman"}</span>
+            </div>
+            <div class="quick-jump-list" id="quickJumpList"></div>
+          </div>
+
+          <div class="back-top-group">
+            <button type="button" class="quick-jump-toggle" id="quickJumpToggle" aria-haspopup="true" aria-expanded="false" aria-label="${lang === "ar" ? "قائمة التنقل السريع" : "Menu Lompat Bagian"}" title="${lang === "ar" ? "أقسام الصفحة" : "Lompat ke Bagian"}">
+              ${window.MTQA.icon("chevronDown")}
+            </button>
+            <button type="button" class="back-top-btn" id="backToTopBtn" aria-label="${lang === "ar" ? "العودة إلى الأعلى" : "Kembali ke Atas"}" title="${lang === "ar" ? "العودة إلى الأعلى" : "Kembali ke Atas"}">
+              <svg class="back-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+                <circle class="back-top-ring-bg" cx="22" cy="22" r="19" />
+                <circle class="back-top-ring-fill" id="backTopRingFill" cx="22" cy="22" r="19" />
+              </svg>
+              <span class="back-top-arrow">${window.MTQA.icon("arrowUp")}</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="${getWaUrl()}" target="_blank" rel="noopener" class="wa-float" aria-label="${esc(t.waFloatLabel)}">
+          ${window.MTQA.icon("whatsapp")}
+          <span>${esc(t.waFloatLabel)}</span>
+        </a>
+      </div>
     `;
   }
 
